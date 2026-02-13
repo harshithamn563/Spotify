@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    background-color: black;
+    height: 100vh;
+    display: flex;
+    padding: 0.5rem;
+}
+
+.sidebar{
+    width: 330px;
+    background-color: #121212;
+    border-radius: 1rem;
+    margin-right: 5px;
+}
+
+.badge{
+    border: none;
+    height: 2rem;
+    padding: 0.25rem 1rem;
+    font-weight: 700;
+    border-radius: 1rem;
+}
+
+.main-content{
+    flex-grow: 1;
+    background-color: #121212;
+    padding: 0 1.5rem;
+    border-radius: 1rem;
+    color: white;
+    overflow: scroll;
+}
+
+
+
+/* Nav Bar */
+.nav{
+    background-color: #121212;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 0.75rem;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+}
+
+.nav-icons{
+    font-size: 2rem;
+}
+
+.nav-options{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-options button{
+    margin-right: 0.75rem;
+}
+
+.card-container{
+    display: flex;
+}
+
+.card{
+    width: 150px;
+    background-color: #232323;
+    padding: 1rem;
+    border-radius: 0.55rem;
+    margin: 1rem 0px 1rem 1.5rem ;
+}
+
+.card img{
+    width: 100%;
+}
+
+.card-title{
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+.card-info{
+    font-size: 0.7rem;
+    opacity: 0.8;
+    margin-top: 1rem;
+}
+/* Music Player */
+
+.music-player{
+    position: fixed;
+    bottom: 0%;
+    width: 100%;
+    height: 72px;
+    background-color: #000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.control-btns{
+    display: flex;
+    gap: 20px;
+}
+
+.btn{
+    width: 1rem;
+    height: 1rem;
+}
+
+.play-btn{
+   width: 2rem;
+   height: 2rem;
+}
+
+.timeline{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.time{
+    padding-top: 4px;
+    color: white;
+}
+
+.left-btns{
+    margin: 8px 8px 0 0;
+    display: flex;
+    gap: 20px;
+}
+
+.right-btns{
+    margin: 8px 0px 0px 8px;
+    display: flex;
+    gap: 20px;
+}
+
+.progress-bar input{
+    width: 400px;
+    height: 0.2rem;
+    background-color: green;
+}
+
+.op-btns{
+    opacity: 0.7;
+}
+
+.op-btns:hover{
+    opacity: 1;
+}
